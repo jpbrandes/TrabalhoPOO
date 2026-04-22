@@ -1,14 +1,12 @@
 public class Principal {
     public static void main(String[] args) {
 
-        // =============================================
-        // 1. Vetor de Alunos
-        // =============================================
+       
         Aluno[] alunos = new Aluno[3];
 
-        alunos[0] = new Aluno("Ana Silva", "99999-1111", new Data(10, 3, 2002), "RA001");
-        alunos[1] = new Aluno("Bruno Costa", "99999-2222", new Data(5, 7, 2001), "RA002");
-        alunos[2] = new Aluno("Carla Souza", "99999-3333", new Data(20, 11, 2003), "RA003");
+        alunos[0] = new Aluno("João Pedro", "99999-1111", new Data(10, 3, 2002), "00001");
+        alunos[1] = new Aluno("Eduardo", "99999-2222", new Data(5, 7, 2001), "00002");
+        alunos[2] = new Aluno("Lucas", "99999-3333", new Data(20, 11, 2003), "00003");
 
         alunos[0].matricular(5);
         alunos[1].matricular(4);
@@ -21,22 +19,20 @@ public class Principal {
             System.out.println("----------------------------");
         }
 
-        // =============================================
-        // 2. Funcionário, Chefe e Professor
-        // =============================================
+        
         Funcionario func = new Funcionario(
-            "Marcos Lima", "88888-0001",
-            new Data(15, 6, 1985), "REG001", 3000.00
+            "Gustavo", "88888-0001",
+            new Data(15, 6, 1985), "000001", 3000.00
         );
 
         Chefe chefe = new Chefe(
-            "Fernanda Rocha", "88888-0002",
-            new Data(22, 9, 1978), "REG002", 6000.00, "Diretora de RH"
+            "Fernanda", "88888-0002",
+            new Data(22, 9, 1978), "000002", 6000.00, "Diretora de RH"
         );
 
         Professor prof = new Professor(
-            "Ricardo Alves", "88888-0003",
-            new Data(8, 1, 1980), "REG003", 4000.00, 20
+            "Ricardo", "88888-0003",
+            new Data(8, 1, 1980), "000003", 4000.00, 20
         );
 
         System.out.println("\n========== FUNCIONÁRIOS ==========");
