@@ -30,7 +30,4 @@ public class Pessoa {
                "\nNascimento: " + nascimento;
     }
 
-//Alterações de teste
-// Segunda alteração de teste.
-
 }
