@@ -14,27 +14,26 @@ public class Funcionario extends Pessoa {
         this.salario = salario;
     }
 
-    public String getRegistro() { return registro; }
+    public String getRegistro() { return this.registro; }
     public void setRegistro(String registro) { this.registro = registro; }
 
-    public final double getSalario() { return salario; }
+    public final double getSalario() { return this.salario; }
     public void setSalario(double salario) {
-        // salario é final, setter mantido por compatibilidade mas não altera o valor
     }
 
     public double bonificar() {
-        return salario * 0.10;
+        return this.salario * 0.10;
     }
 
     public double getSalarioComBonificacao() {
-        return salario + bonificar();
+        return this.salario + bonificar();
     }
 
     @Override
     public String toString() {
         return super.toString() +
-               "\nRegistro: " + registro +
-               String.format("\nSalário: R$ %.2f", salario) +
+               "\nRegistro: " + getRegistro() +
+               String.format("\nSalário: R$ %.2f", getSalario()) +
                String.format("\nSalário com Bonificação: R$ %.2f", getSalarioComBonificacao());
     }
 }

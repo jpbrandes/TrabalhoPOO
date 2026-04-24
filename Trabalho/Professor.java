@@ -11,12 +11,12 @@ public class Professor extends Funcionario {
         this.horasAula = horasAula;
     }
 
-    public int getHorasAula() { return horasAula; }
+    public int getHorasAula() { return this.horasAula; }
     public void setHorasAula(int horasAula) { this.horasAula = horasAula; }
 
     @Override
     public double bonificar() {
-        return horasAula * 10.0;
+        return this.horasAula * 10.0;
     }
 
     @Override
@@ -27,6 +27,6 @@ public class Professor extends Funcionario {
     @Override
     public String toString() {
         return super.toString() +
-               "\nHoras-aula semanais: " + horasAula;
+               "\nHoras-aula semanais: " + getHorasAula();
     }
 }

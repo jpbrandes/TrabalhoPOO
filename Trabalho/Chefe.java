@@ -11,7 +11,7 @@ public class Chefe extends Funcionario {
         this.cargo = cargo;
     }
 
-    public String getCargo() { return cargo; }
+    public String getCargo() { return this.cargo; }
     public void setCargo(String cargo) { this.cargo = cargo; }
 
     @Override
