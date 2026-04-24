@@ -15,10 +15,10 @@ public class Aluno extends Pessoa {
         this.matricula = false;
     }
 
-    public String getRa() { return ra; }
+    public String getRa() { return this.ra; }
     public void setRa(String ra) { this.ra = ra; }
 
-    public int getDisciplinas() { return disciplinas; }
+    public int getDisciplinas() { return this.disciplinas; }
     public void setDisciplinas(int disciplinas) { this.disciplinas = disciplinas; }
 
     public void matricular(int disciplinas) {
@@ -27,15 +27,15 @@ public class Aluno extends Pessoa {
     }
 
     public double getCargaSemanal() {
-        return disciplinas * 4.0;
+        return this.disciplinas * 4.0;
     }
 
     @Override
     public String toString() {
         return super.toString() +
-               "\nRA: " + ra +
-               "\nDisciplinas: " + disciplinas +
-               "\nMatriculado: " + (matricula ? "Sim" : "Não") +
+               "\nRA: " + getRa() +
+               "\nDisciplinas: " + getDisciplinas() +
+               "\nMatriculado: " + (this.matricula ? "Sim" : "Não") +
                "\nCarga Semanal: " + getCargaSemanal() + "h";
     }
 }
