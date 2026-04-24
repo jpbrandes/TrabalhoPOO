@@ -14,20 +14,20 @@ public class Pessoa {
         this.nascimento = nascimento;
     }
 
-    public String getNome() { return nome; }
+    public String getNome() { return this.nome; }
     public void setNome(String nome) { this.nome = nome; }
 
-    public String getTelefone() { return telefone; }
+    public String getTelefone() { return this.telefone; }
     public void setTelefone(String telefone) { this.telefone = telefone; }
 
-    public Data getNascimento() { return nascimento; }
+    public Data getNascimento() { return this.nascimento; }
     public void setNascimento(Data nascimento) { this.nascimento = nascimento; }
 
     @Override
     public String toString() {
-        return "Nome: " + nome +
-               "\nTelefone: " + telefone +
-               "\nNascimento: " + nascimento;
+        return "Nome: " + getNome() +
+               "\nTelefone: " + getTelefone() +
+               "\nNascimento: " + getNascimento();
     }
 
 }
